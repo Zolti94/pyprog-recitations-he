@@ -134,6 +134,40 @@
   line-height: 1.35;
 }
 .rise-enabled .reveal .slides .jp-CodeCell .dataframe { font-size: 18px; }
+.rise-enabled .reveal .slides .jp-CodeCell .cm-content {
+  min-width: 0;
+  flex: 1 1 auto;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.rise-enabled .reveal .slides .jp-CodeCell .cm-line {
+  white-space: inherit;
+  overflow-wrap: inherit;
+}
+.jp-Notebook .jp-MarkdownCell .jp-MarkdownOutput pre,
+.rise-enabled .reveal .slides .jp-MarkdownOutput pre {
+  box-sizing: border-box;
+  width: auto;
+  max-width: 100%;
+  margin: .5em 0;
+  padding: .4em .65em;
+  border: 1px solid var(--jp-cell-editor-border-color, #c7c7c7);
+  border-radius: 3px;
+  background: var(--jp-cell-editor-background, #f5f5f5);
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  overflow: auto;
+}
+.jp-Notebook .jp-MarkdownCell .jp-MarkdownOutput pre code,
+.rise-enabled .reveal .slides .jp-MarkdownOutput pre code {
+  display: block;
+  padding: 0;
+  background: transparent;
+  white-space: inherit;
+  overflow-wrap: inherit;
+  overflow: visible;
+  max-height: none;
+}
 .rise-enabled .reveal .slides .jp-MarkdownOutput table { font-size: 23px; }
 .reveal .jp-MarkdownCell :is(h1, h2, h3, h4) {
   line-height: 1.22;
@@ -152,8 +186,20 @@
 .reveal .exam-reader {
   font-size: .87em;
 }
+.rise-enabled .reveal .slides section:not(.stack):has(.jp-CodeCell, .jp-MarkdownOutput pre) {
+  top: 0 !important;
+  bottom: 0;
+  height: max-content;
+  max-height: 92%;
+  margin-block: auto;
+  box-sizing: border-box;
+  overflow-y: auto;
+  overflow-x: hidden;
+}
 .rise-enabled .reveal .slides section:not(.stack):has(.exam-reader) {
   top: 0 !important;
+  bottom: auto;
+  margin-block: 0;
   max-height: 98%;
   overflow-x: hidden;
   overflow-y: auto;
