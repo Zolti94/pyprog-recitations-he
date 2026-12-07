@@ -1,5 +1,6 @@
 /* Hebrew teaching material. JupyterLab and RISE share these rules. */
 .jp-Notebook .jp-MarkdownOutput,
+.jp-Notebook .jp-MarkdownCell .myst,
 .reveal .jp-MarkdownOutput,
 .reveal .jp-RenderedMarkdown,
 .bd-article {
@@ -30,6 +31,11 @@
   direction: ltr;
   text-align: left;
   unicode-bidi: isolate;
+}
+/* Let each Markdown source line follow its first strong character while editing. */
+body:not(.rise-enabled) .jp-Notebook .jp-MarkdownCell .cm-line {
+  unicode-bidi: plaintext;
+  text-align: start;
 }
 .paired-diagrams {
   display: flex;
