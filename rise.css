@@ -1,0 +1,186 @@
+/* Hebrew teaching material. JupyterLab and RISE share these rules. */
+.jp-Notebook .jp-MarkdownOutput,
+.reveal .jp-MarkdownOutput,
+.reveal .jp-RenderedMarkdown,
+.bd-article {
+  direction: rtl;
+  text-align: start;
+}
+:is(.jp-MarkdownCell, .reveal, .bd-article) :is(.jp-RenderedHTMLCommon, .jp-RenderedMarkdown, .myst) :is(h1, h2, h3, h4, h5, h6, p, blockquote, li, th, td, summary) {
+  direction: rtl;
+  text-align: start;
+}
+:is(.jp-MarkdownCell, .reveal, .bd-article) :is(ul, ol) {
+  direction: rtl;
+  padding-inline-start: 1.6em;
+  margin-inline-start: 0;
+  margin-inline-end: 0;
+}
+:is(.jp-MarkdownCell, .reveal, .bd-article) table {
+  direction: rtl;
+  margin: .7em 0 .7em auto;
+}
+:is(.jp-MarkdownCell, .reveal, .bd-article) :is(code, kbd, samp, .math, mjx-container) {
+  direction: ltr;
+  unicode-bidi: isolate;
+}
+:is(.jp-MarkdownCell, .reveal, .bd-article) :is(pre, pre code),
+.jp-Notebook :is(.cm-editor, .cm-line, .jp-OutputArea pre, .dataframe),
+.reveal :is(.cm-editor, .cm-line, .jp-OutputArea pre, .dataframe) {
+  direction: ltr;
+  text-align: left;
+  unicode-bidi: isolate;
+}
+.paired-diagrams {
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 2%;
+}
+.paired-diagrams img {
+  max-width: 48% !important;
+  object-fit: contain;
+}
+.jp-MarkdownCell table.string-indices,
+.reveal table.string-indices,
+.bd-article table.string-indices,
+.string-indices :is(th, td) {
+  direction: ltr !important;
+  text-align: center;
+}
+.exam-reader {
+  color: inherit;
+  direction: rtl;
+  text-align: start;
+  border: 1px solid #7294a2;
+  border-inline-start: .25em solid #32728a;
+  border-radius: .35em;
+  padding: .3em .7em;
+  margin-block: .6em;
+}
+.exam-reader > summary, .exam-group > summary {
+  display: block;
+  list-style: none;
+  cursor: pointer;
+  padding-block: .18em;
+  font-weight: 600;
+}
+.exam-reader summary::-webkit-details-marker { display: none; }
+.exam-reader summary::before {
+  display: inline-block;
+  width: 1.05em;
+  color: #32728a;
+  content: "◂";
+}
+.exam-reader[open] > summary::before, .exam-group[open] > summary::before { content: "▾"; }
+.exam-reader > summary:focus-visible, .exam-group > summary:focus-visible, .exam-pages:focus-visible {
+  outline: 2px solid #39849b;
+  outline-offset: 2px;
+}
+.exam-group {
+  margin-block: .25em;
+}
+.exam-pages {
+  max-height: min(52vh, 450px);
+  overflow: auto;
+  overscroll-behavior: contain;
+  scrollbar-gutter: stable;
+  padding: 0 .35em;
+  background: #edf0f2;
+  direction: rtl;
+}
+.exam-pages img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-width: 100%;
+  max-height: none !important;
+  margin: .5em auto;
+  box-shadow: 0 1px 4px #71777b;
+}
+.reveal .slides {
+  text-align: start;
+}
+.rise-enabled .reveal .slides .jp-Cell {
+  font-size: 26px;
+  box-sizing: border-box;
+  width: 92%;
+  max-width: 1180px;
+  margin-inline: auto;
+}
+.rise-enabled .reveal .slides .jp-MarkdownOutput {
+  font: 26px/1.4 Arial, sans-serif;
+  padding-inline: .35em;
+}
+.rise-enabled .reveal .slides .jp-MarkdownOutput h1 { font-size: 50px; }
+.rise-enabled .reveal .slides .jp-MarkdownOutput h2 { font-size: 39px; }
+.rise-enabled .reveal .slides .jp-MarkdownOutput h3 { font-size: 33px; }
+.rise-enabled .reveal .slides .jp-MarkdownOutput :is(h4, h5, h6) { font-size: 28px; }
+.rise-enabled .reveal .slides .jp-MarkdownOutput :is(h1, h2, h3, h4, h5, h6) {
+  margin: .35em 0 .22em;
+  line-height: 1.2;
+  font-family: Arial, sans-serif;
+  font-weight: 650;
+}
+.rise-enabled .reveal .slides .jp-MarkdownOutput :is(p, ul, ol, li) {
+  font-size: inherit;
+  line-height: 1.4;
+}
+.rise-enabled .reveal .slides .jp-MarkdownOutput p { margin-block: .35em; }
+.rise-enabled .reveal .slides .jp-MarkdownOutput :is(pre, pre code),
+.rise-enabled .reveal .slides .jp-CodeCell :is(.cm-content, .cm-line, pre) {
+  font-family: Consolas, "DejaVu Sans Mono", monospace;
+  font-size: 21px;
+  line-height: 1.35;
+}
+.rise-enabled .reveal .slides .jp-CodeCell .dataframe { font-size: 18px; }
+.rise-enabled .reveal .slides .jp-MarkdownOutput table { font-size: 23px; }
+.reveal .jp-MarkdownCell :is(h1, h2, h3, h4) {
+  line-height: 1.22;
+  text-transform: none;
+  overflow-wrap: break-word;
+}
+.reveal .jp-MarkdownCell table {
+  font-size: .9em;
+}
+.reveal .jp-MarkdownCell img:not(.exam-pages img) {
+  max-width: 100%;
+  height: auto;
+  max-height: 61vh;
+  object-fit: contain;
+}
+.reveal .exam-reader {
+  font-size: .87em;
+}
+.rise-enabled .reveal .slides section:not(.stack):has(.exam-reader) {
+  top: 0 !important;
+  max-height: 98%;
+  overflow-x: hidden;
+  overflow-y: auto;
+  box-sizing: border-box;
+}
+.rise-enabled .reveal .exam-reader[open] {
+  max-height: min(61vh, 490px);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+.reveal .exam-pages {
+  max-height: 335px;
+}
+.reveal .exam-pages img {
+  border: 0;
+}
+@media (max-width: 860px) {
+  .rise-enabled .reveal .slides .jp-Cell { width: 96%; }
+  .rise-enabled .reveal .slides .jp-MarkdownOutput { font-size: 21px; }
+  .rise-enabled .reveal .slides .jp-MarkdownOutput h1 { font-size: 38px; }
+  .rise-enabled .reveal .slides .jp-MarkdownOutput h2 { font-size: 30px; }
+  .rise-enabled .reveal .slides .jp-MarkdownOutput h3 { font-size: 26px; }
+  .rise-enabled .reveal .slides .jp-MarkdownOutput :is(h4, h5, h6) { font-size: 23px; }
+  .rise-enabled .reveal .slides .jp-MarkdownOutput table { font-size: 18px; }
+  .rise-enabled .reveal .slides .jp-CodeCell :is(.cm-content, .cm-line, pre),
+  .rise-enabled .reveal .slides .jp-MarkdownOutput pre code { font-size: 17px; }
+}
+@media (max-height: 700px) {
+  .rise-enabled .reveal .exam-pages { max-height: 34vh; }
+}

@@ -1,0 +1,9 @@
+jupyter-book==1.0.4.post1
+matplotlib
+numpy
+pandas
+imageio
+JupyterQuiz
+jupyterlab>=4.1,<5
+jupyterlab-rise>=0.43,<0.44
+jupyterlab-myst>=2.7,<3
