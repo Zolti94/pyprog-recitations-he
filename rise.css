@@ -233,6 +233,25 @@ body:not(.rise-enabled) .jp-Notebook .jp-MarkdownCell .cm-line {
   .rise-enabled .reveal .slides .jp-CodeCell :is(.cm-content, .cm-line, pre),
   .rise-enabled .reveal .slides .jp-MarkdownOutput pre code { font-size: 17px; }
 }
+/* Let compact slides scroll above RISE's fixed navigation buttons. */
+@media (max-width: 860px) and (max-height: 700px) {
+  .rise-enabled .reveal .slides section:not(.stack):has(.jp-Cell, .jp-MarkdownOutput pre) {
+    top: 0 !important;
+    bottom: 100px;
+    height: max-content;
+    max-height: calc(100% - 112px);
+    margin-block: auto;
+    box-sizing: border-box;
+    overflow-y: auto;
+    overflow-x: hidden;
+  }
+  .rise-enabled .reveal .jp-MarkdownOutput :not(pre) > code {
+    display: inline-block;
+    max-width: 100%;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+  }
+}
 @media (max-height: 700px) {
   .rise-enabled .reveal .exam-pages { max-height: 34vh; }
 }
