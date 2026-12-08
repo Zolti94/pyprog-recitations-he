@@ -4,14 +4,14 @@
 format: jb-book
 root: intro
 chapters:
-- file: rec0
-- file: rec1
-- file: rec2
-- file: rec3
-- file: rec4
-- file: rec5
-- file: rec6
-- file: rec7
-- file: rec8
-- file: rec9
+- file: rec00
+- file: rec01
+- file: rec02
+- file: rec03
+- file: rec04
+- file: rec05
+- file: rec06
+- file: rec07
+- file: rec08
+- file: rec09
 - file: rec10
